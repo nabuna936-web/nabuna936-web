@@ -20,6 +20,10 @@
 - [AI 预算护栏 Pro](https://github.com/nabuna936-web/ai-budget-guard-pro)
 - [数字商品发布工作台 Pro](https://github.com/nabuna936-web/launch-ops-pro)
 
+- [接单报价与变更控制 Pro](https://github.com/nabuna936-web/freelance-scope-pro)
+
+- [客户资料跟进 Pro](https://github.com/nabuna936-web/client-followup-pro)
+
 商业版的介绍与合成示例已经公开，完整文件采用商业授权。目前收款尚未开通，请以实际商品页的状态和交付说明为准。
 
 ## 需要 Skill 服务？
