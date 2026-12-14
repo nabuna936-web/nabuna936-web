@@ -6,11 +6,14 @@
 
 主页提供 5 元/月的自愿创作支持，不包含付费 Skill、定制服务或更新承诺。关注与支持完全自愿，免费开源项目无需付费也可使用。
 
+
+**新系列：[星见工作室 · 10款原创免费开源Skill](https://github.com/nabuna936-web/starlight-skills)** — [在线演示](https://nabuna936-web.github.io/starlight-skills/)。覆盖文档、表格、网页、MCP与研究，附中文教程与轻量二次元主题。
+
 ## 免费开源项目
 
 | 项目 | 用途 |
 |---|---|
-| [Codex 用量悬浮窗](https://github.com/nabuna936-web/codex-usage-meter) | 本机 Token 统计与人民币费用估算 |
+| [Codex 用量悬浮窗](https://github.com/nabuna936-web/codex-usage-meter) | 本机 Token/API 估算与可选 CCTQ 网页账单同步 |
 | [CSV 表格急救员](https://github.com/nabuna936-web/csv-rescue-skill) | 可追溯的 CSV 清洗与金额核对 |
 | [软件交付验收助手](https://github.com/nabuna936-web/repo-handoff-skill) | 文件编目、证据和待验清单 |
 | [网页上线体检](https://github.com/nabuna936-web/web-acceptance-skill) | 有边界的 HTTP 与 HTML 检查 |
